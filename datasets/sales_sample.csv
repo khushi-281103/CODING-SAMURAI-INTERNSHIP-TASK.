@@ -1,0 +1,6 @@
+InvoiceID,Date,Product,Category,Quantity,UnitPrice,Total
+1,2024-01-05,Apple,Fresh Fruit,10,0.5,5.0
+2,2024-01-06,Banana,Fresh Fruit,20,0.2,4.0
+3,2024-01-07,Bread,Bakery,5,1.5,7.5
+4,2024-01-08,Milk,Dairy,8,0.8,6.4
+5,2024-01-09,Chocolate,Snacks,3,2.0,6.0
